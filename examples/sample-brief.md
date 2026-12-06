@@ -1,11 +1,11 @@
 # EXAMPLE DATA — ILLUSTRATIVE ONLY
 
-> **Everything below is made-up demonstration data.** The company name is used
+> **Everything below is made-up demonstration data.** The company is fictional and used
 > only to show the format. Numbers are round placeholders, not real figures,
 > not a forecast, and not a statement about the company. No real holdings.
 > **Not investment advice. Study only.**
 
-# Example: Microsoft (MSFT) — neutral debate brief
+# Example: Example Corp (EXMP) — neutral debate brief
 - Scope: "Does a large-cap software/cloud company's growth justify its multiple?"
 - As-of: 2026-01-15 (EXAMPLE) | Data: placeholders `[EX]`
 - Format: see `moderator/MODERATOR.md`
