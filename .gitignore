@@ -1,0 +1,27 @@
+# Your own sources: never commit books, filings dumps, or indexes
+rag/*/sources/
+rag/*/index/
+rag/index/
+*.epub
+*.pdf
+*.faiss
+*.npy
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials*.json
+token*.txt
+
+# Local debate output (keep your own briefs private unless you scrub them)
+briefs/
+debates/
+
+# Misc
+.DS_Store
+__pycache__/
+.venv/
