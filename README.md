@@ -72,6 +72,13 @@ Details: [`moderator/MODERATOR.md`](moderator/MODERATOR.md), [`evidence/EVIDENCE
 ## Persona structure
 Each persona file has the same sections: value hierarchy, core concepts, causal reasoning, critical filters, evidence-level transparency, retrieval, debate behaviour, and a "never" list. It clones *how someone reasons*, not their voice. All text is paraphrased; no book text is included.
 
+## Related: persona learning bot
+Want a fifth seat for someone these four don't cover? The sibling [persona-learning-bot-template](../persona-learning-bot-template/)
+learns an **anonymous** public figure's concepts from their videos and posts into a graph + vector index, derives a versioned
+principles file with sources, tracks the time-bound watch points they state, and can export a ready-made `PERSONA.md` in this
+template's format (`python -m plb export-persona`). Company facts still go through the evidence officer; the learned seat only
+supplies a way of looking at them. Integration guide: `persona-learning-bot-template/docs/integration-investment-council.md`.
+
 ## Limitations
 - **Not the real people.** Clones built from public ideas can be wrong, oversimplified, or outdated.
 - **LLM output can be wrong.** Numbers and sources must be verified; the evidence officer reduces but doesn't eliminate errors.
@@ -95,6 +102,7 @@ MIT © 2026 Junwoo Son
 - **사회자**는 의견 없이 진행만 하고, **증거관**은 주장마다 출처를 확인해 판정합니다(근거 있음 / 추가 필요 / 거부).
 - 모든 사실에는 출처와 날짜, 추측은 `INFER`, 정보 부족은 `GAP`으로 표시합니다.
 - 각자 자료(책·공시)는 직접 `rag/<persona>/sources/`에 넣어 쓰며, 이 저장소에는 포함돼 있지 않습니다.
+- 다섯 번째 자리가 필요하면 자매 템플릿 *persona-learning-bot-template*으로 익명 인물을 학습시켜 `PERSONA.md`로 내보낼 수 있습니다.
 - 시작: 봇 6개 만들기 → 각 `*.md`의 "Bot instructions"를 붙여넣기 → 사회자에게 종목과 질문 전달.
 
 ⚠️ **투자 권유가 아닙니다.** 관찰·학습 목적이며, 페르소나는 실제 인물이 아닙니다.

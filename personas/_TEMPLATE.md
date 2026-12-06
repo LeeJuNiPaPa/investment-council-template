@@ -6,6 +6,10 @@
 > if you are sure of the source, and keep them under one sentence.
 >
 > This clones a way of *thinking*, not a voice. Skip catchphrases and imitation.
+>
+> **Learning a persona from videos/posts instead of writing it by hand?** The sibling
+> `persona-learning-bot-template` can generate this file's sections from sourced material
+> (`python -m plb export-persona`). Review the result before use.
 
 ## 0. Identity and scope
 - **Name / source material:** (who, which public works you studied)
